@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	var accordions = document.querySelectorAll('.mf-accordion');
 	for (let i = 0; i < accordions.length; i++) {
 		let collapse = accordions[i].hasAttribute("data-mf-collapse");
-		let items = accordions[i].querySelectorAll("li");
+		let items = accordions[i].querySelectorAll(":scope > li");
 		for (let j=0; j<items.length; j++) {
 			if (j%2==0) {
 				items[j].classList.add("mf-accordion-item");
@@ -68,11 +68,11 @@ document.addEventListener('DOMContentLoaded', function() {
 	/*-------------------------------------------------*/
 	var tabgroups = document.querySelectorAll('.mf-tabs');
 	for (let i = 0; i < tabgroups.length; i++) {
-		let contents = tabgroups[i].querySelectorAll("div");
+		let contents = tabgroups[i].querySelectorAll(":scope > div");
 		for (let i=0; i<contents.length; i++) {
 			contents[i].classList.add("mf-tab-content");
 		}
-		let items = tabgroups[i].querySelectorAll("ul > li > a");
+		let items = tabgroups[i].querySelectorAll(":scope > ul > li > a");
 		for (let j=0; j<items.length; j++) {
 			let target = items[j].getAttribute("data-mf-target");
 			if(target !== null){
@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', function() {
 						items[k].parentNode.classList.remove("active");
 					}
 					items[j].parentNode.classList.add("active");
-					let contents = tabgroups[i].querySelectorAll("div");
+					let contents = tabgroups[i].querySelectorAll(":scope > div");
 					for(let k=0; k<contents.length; k++) {
 						contents[k].classList.remove("active");
 					}

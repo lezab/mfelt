@@ -1,6 +1,8 @@
 ul.mf-accordion {
 	list-style: none;
+	margin: 0;
 	margin-bottom: 20px;
+	padding: 0;
 }
 ul.mf-accordion > :first-child {
 	border-radius: 5px 5px 0 0;

@@ -179,29 +179,29 @@ select.mf-form-control[size] > option {
 	cursor: pointer;
 }
 .mf-form-file-control {
-  position: relative;
-  display: inline-block;
+	position: relative;
+	display: inline-block;
 }
 .mf-form-file-control > input[type=file] {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  border: 0;
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	border: 0;
 }
 .mf-form-file-control > label {
-  display: inline-block;
-  padding: 10px 20px;
-  background-color: #007BFF;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background-color 0.3s;
+	display: inline-block;
+	padding: 10px 20px;
+	background-color: #007BFF;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background-color 0.3s;
 }
 .mf-form-file-control > label:hover {
-  background-color: #0056b3;
+	background-color: #0056b3;
 }

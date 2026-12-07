@@ -54,7 +54,7 @@ Ajoutez ces lignes à l'en-tête de vos fichiers HTML ou à votre template HTML 
 
 ## 🎨 Icônes
 
-MFelt est également livré avec des icônes qui ne sont pas documentées ici. Il s'agit d'un fork de Bootstrap Icons, sauf qu'il n'inclut pas les icônes SVG. Quelques exemples ci-dessous montrent comment il peut être utilisé.
+MFelt est également livré avec des icônes qui ne sont pas documentées ici. Il s'agit d'un fork de Bootstrap Icons, sauf qu'il n'inclut pas les icônes SVG. Quelques exemples dans la documentation montrent comment il peut être utilisé.
 
 ## 📄 Licence
 
@@ -118,7 +118,7 @@ Add these lines to the header of your HTML files or to your HTML template:
 
 ## 🎨 Icons
 
-MFelt also comes with icons which are not documented here. It is a fork of bootstrap icons except that it does not include svg icons. Some examples below show how it can be used.
+MFelt also comes with icons which are not documented here. It is a fork of bootstrap icons except that it does not include svg icons. Some examples in the documentation show how it can be used.
 
 ## ⚡ JavaScript
 
